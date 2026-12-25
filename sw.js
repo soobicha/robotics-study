@@ -1,5 +1,5 @@
 // Keeps the whole app on the device. Each version has its own store, and the old one goes only when the new one is complete.
-const NAME = 'robotics-study-35bb23ee';
+const NAME = 'robotics-study-f6c798f8';
 const FILES = ['./', 'index.html', 'manifest.webmanifest', 'icon-180.png', 'icon-192.png', 'icon-512.png'];
 self.addEventListener('install', e => e.waitUntil(caches.open(NAME).then(c => c.addAll(FILES.map(f => new Request(f, { cache: 'reload' })))).then(() => self.skipWaiting())));
 // only this app's own stores are touched: other apps may live on the same address
